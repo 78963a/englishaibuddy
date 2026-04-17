@@ -1,0 +1,5 @@
+{
+  "name": "Kids English AI Buddy",
+  "description": "A fun English learning companion for Korean and Japanese elementary students using Gemini AI.",
+  "requestFramePermissions": ["microphone", "geolocation"]
+}
